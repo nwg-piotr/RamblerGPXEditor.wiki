@@ -25,7 +25,7 @@ Touch a POI marker on the map to enter the **POI properties dialog**:
 
 ![Main screen](http://dev.nwg.pl/redit/poi_properties.png)
 
-You should define the POI **Name** and select its **Type** (or enter a new one). The rest of fields is optional. Press the **Delete** button to delete POI.
+You should define the POI **Name** and select its **Type** (or enter a new one). The rest of fields is optional. Press **OK** to confirm. Press the **Delete** button to delete POI.
 
 Touch the **Menu button** to access further POI Manager features:
 
