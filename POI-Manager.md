@@ -18,7 +18,7 @@ Touch the **Filter button** to open the **POI view filter** dialog:
 ![Main screen](http://dev.nwg.pl/redit/poi_filtering.png)
 
 - **Filter by Types:** filters view to show POI which have certain types assigned.
-- **Filter by Distance:** filters view to show POI which in certain range from your current location.
+- **Filter by Distance:** filters view to show POI in specified range from your current location.
 - **Filter by Age:** filters view to show POI which were created / modified in a certain period of time.
 
 Touch a POI marker on the map to enter the **POI properties dialog**:
