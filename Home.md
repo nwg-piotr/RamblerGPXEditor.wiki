@@ -1,1 +1,1 @@
-Welcome to the RamblerGPXEditor wiki!
+Rambler GPX Editor is an Android application to manage and edit your [POI (Points Of Interest)](https://en.wikipedia.org/wiki/Point_of_interest), Routes and Tracks stored in [GPX format](https://en.wikipedia.org/wiki/GPS_Exchange_Format). It offers graphical interface to visualize data browsing and edition, and variety of tools to import/export them from/to external GPX files. Additionally the currently used date set is accessible to external applications via a shared data folder.
