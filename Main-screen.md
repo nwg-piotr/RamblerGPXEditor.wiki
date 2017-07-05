@@ -2,7 +2,7 @@ On the main application screen you'll find buttons to launch Managers.
 
 ![Main screen](http://dev.nwg.pl/redit/main.png)
 
-On the bottom part there's the file menu:
+The bottom part of the screen contains the file menu:
 
 - **New data:** clears currently used data set. Note: those data represent content of the shared folder, which may be used by external apps.
 - **Open file:** opens an external GPX file.
@@ -12,7 +12,7 @@ On the bottom part there's the file menu:
 The main screen menu contains the 'Settings' entry. Touch to open the dialog to set common editors settings: 
 
 - Units: Metric (km/kph), Imperial (mi/mph) or Nautical (nmi/kn).
-- Allow map rotation: off by default, lest allow to rotate the map in Managers.
-
+- Allow map rotation: off by default - allows to rotate the map in Managers.
+  
 
 ![Main screen](http://dev.nwg.pl/redit/main_settings.png)
