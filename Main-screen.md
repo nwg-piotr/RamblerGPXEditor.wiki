@@ -1,0 +1,1 @@
+![Main screen](http://dev.nwg.pl/redit/main.png)
