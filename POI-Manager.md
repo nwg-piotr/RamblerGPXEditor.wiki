@@ -13,13 +13,13 @@ The bottom menu bar buttons:
 
 The text line above the buttons indicates how many POI of the total POI number is visible at current view filtering.
 
-Touch the Filter button to open the **POI view filter** dialog:
+Touch the **Filter button** to open the **POI view filter** dialog:
 
 ![Main screen](http://dev.nwg.pl/redit/poi_filtering.png)
 
-- **Filter by Types:** shows POI which have certain types assigned.
-- **Filter by Distance:** shows POI which in certain range from your current location.
-- **Filter by Age:** shows POI which were created / modified in a certain period of time.
+- **Filter by Types:** filters view to show POI which have certain types assigned.
+- **Filter by Distance:** filters view to show POI which in certain range from your current location.
+- **Filter by Age:** filters view to show POI which were created / modified in a certain period of time.
 
 Touch a POI marker on the map to enter the **POI properties dialog**:
 
