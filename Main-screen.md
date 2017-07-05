@@ -4,7 +4,7 @@ On the main application screen you'll find buttons to launch Managers.
 
 The bottom part of the screen contains the file menu:
 
-- **New data:** clears currently used data set. Note: those data represent content of the shared folder, which may be used by external apps.
+- **New data:** clears currently used data set. Note: these data represent content of the shared folder, which may be used by external apps.
 - **Open file:** opens an external GPX file.
 - **Save file:** saves current data set to a GPX file.
 - **Sync data:** forces saving the current data set to the shared folder. Note: this is also performed while exiting Editor with the back key.  
