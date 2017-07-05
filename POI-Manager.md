@@ -31,7 +31,7 @@ Touch the **Menu button** to access further POI Manager features:
 
 ![Main screen](http://dev.nwg.pl/redit/poi_menu.png)
 
-- **New by Lat/Lon:** allows to create a POI by entering its Latitude and Longitude (GPS format).
+- **New by Lat/Lon:** creates a POI by entering its Latitude and Longitude (GPS format).
 - **Clear all:** clears all POI data in current data set.
-- **Import:** allows to import POI from an external GPX file. You can select which POI to import or import all. Note: the GPX file may contain any data, also Routes and Tracks. Nothing but POI will be visible here.
-- **Export:** allows to export your POI (all or current filtered view) to a new or existing GPX file. Exporting POI works in the additive way: your POI data will be added to the current file content.
+- **Import:** imports POI from an external GPX file. You can either select POI to import or import all. Note: the GPX file may contain any data, also Routes and Tracks. Nothing but POI will be visible here.
+- **Export:** exports your POI (all or current filtered view) to a new or existing GPX file. Exporting POI works in additive way: your POI will be added to the current file content.
