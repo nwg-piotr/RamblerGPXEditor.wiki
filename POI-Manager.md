@@ -1,0 +1,14 @@
+On the POI Manager screen you'll see your Points Of Interes colored by types.  
+
+The My Location button (below the menu button) scrolls the map to your current location (if already acquired).
+
+![Main screen](http://dev.nwg.pl/redit/poi.png)
+
+The bottom menu bar buttons:
+
+- **Filter button:** launches the view filtering dialog.
+- **(-) button:** zooms the map out.
+- **[ ] Zoom to fit button:** zooms the map to fit all the POI visible at current filtering settings.
+- **(+) button:** zooms the map in.
+
+The text line above the buttons indicates how many POI of the total POI number is visible at current view filtering.
