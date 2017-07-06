@@ -1,4 +1,4 @@
-After you press the Route Manager button, and the **Zoom to fit** button, you may see a mess: many routes drawn one over another, or tiny, barely visible lines scattered around the map. In other words - graphical representation of your Routes database may be difficult to read:
+After you open the Route Manager, and use the **Zoom to fit** button, you may see a mess: many routes drawn one over another, or tiny, barely visible lines scattered around the map. In other words - graphical representation of your Routes database may be difficult to read:
 
 ![Main screen](http://dev.nwg.pl/redit/routes_browser.png)
 
