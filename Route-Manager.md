@@ -19,9 +19,9 @@ Touch the map anywhere to deselect currently selected route. Touch the **Zoom to
 The bottom menu bar buttons:
 
 - **Filter button:** launches the view filtering dialog.
-- **|< Previous button:** selects the previous route in current sorting order.
+- **|< Previous button:** selects the previous route.
 - **[ ] Zoom to fit button:** zooms the map to fit all the POI visible at current filtering settings.
-- **>| Next button:** selects the next route in current sorting order.
+- **>| Next button:** selects the next route.
 - **Pencil button:** opens currently selected Route in the **Route Editor**.
 
 Touch the **Filter button** to enter the **Routes view filter** dialog:
@@ -34,7 +34,7 @@ Touch the **Filter button** to enter the **Routes view filter** dialog:
 
 # Routes Browser Menu
 
-The Browser menu launches other activities, and provides I/O to import and export routes. The features greyed out in the picture below apply to the currently selected route. 
+The Browser menu launches other activities, and provides I/O to import and export routes. The menu entries greyed out in the picture below apply to the currently selected route. 
 
 ![Main screen](http://dev.nwg.pl/redit/routes_browser_menu.png)
 
