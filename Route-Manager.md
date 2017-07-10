@@ -28,7 +28,7 @@ Touch the **Filter button** to enter the **Routes view filter** dialog:
 
 ![Main screen](http://dev.nwg.pl/redit/routes_browser_filter.png)
 
-- **Filter by Types:** filters view to show Routes of certain types.
+- **Filter by Types:** filters view to show Routes of certain type(s).
 - **Filter by Length:** filters view to show Routes in specified length range.
 - **Distance to route:** filters view to show Routes which nearest point there is in a specified distance range.
 
