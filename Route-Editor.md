@@ -1,0 +1,10 @@
+The **Route Editor** activity performs a dual role: 
+1. Select **Draw manually** in the [[Routes Browser menu|Route-Manager#routes-browser-menu]] to open the Route Editor, and draw a new route manually, point-by-point.
+1. Select a Route in the [[Routes Browser|Route-Manager#routes-browser]], and press the **Pencil button** to edit points of the currently selected Route.
+
+![Route Editor](http://dev.nwg.pl/redit/route_editor.png)
+
+Pay attention that a limited, nearest to the center of the map amount of route points is being drawn at a time, in order to limit the memory usage. Scroll / zoom the map in to select the area you want to edit.
+
+The markers number limitation applies to the POI too. If you turn the POI layer on, just the markers in the current map bounds will be drawn. As you scroll the map, the view should refresh on the `MotionEvent.ACTION_UP` event. Tap the map again if it happens not to.
+
