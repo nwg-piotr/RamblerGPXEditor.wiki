@@ -6,7 +6,7 @@ The **Route Editor** activity performs a dual role:
 
 Pay attention that a limited, nearest to the center of the map amount of route points is being drawn at a time, in order to limit the memory usage. Scroll / zoom the map in to select the area you want to edit.
 
-The markers number limitation applies to the POI too. If you turn the POI layer on, just the markers in the current map bounds will be drawn. As you scroll the map, the view should refresh on the `MotionEvent.ACTION_UP` event. Tap the map again if it happens not to.
+The markers number limitation applies to the POI too. If you turn the POI layer on, just the markers in the current map bounds will be drawn. As you scroll the map, the view should refresh on the [[MotionEvent.ACTION_UP|RouteEditorActivity.java#L959]] event. Tap the map again if it happens not to.
 
 **Route point actions:**
 
