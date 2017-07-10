@@ -11,8 +11,8 @@ The markers number limitation applies to the POI too. If you turn the POI layer 
 **Route point actions:**
 
 - **Long press** the map to add a new route point.
-- **Drag** marker to change the route point position.
-- **Touch a route point** to display the **Route Point Menu**:
+- **Drag** a marker to change the route point position.
+- **Touch a route point** marker to display the **Route Point edition** dialog:
 
 ![Route Point Dialog](http://dev.nwg.pl/redit/route_editor_point_dialog.png)
 
