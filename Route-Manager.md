@@ -22,7 +22,7 @@ The bottom menu bar buttons:
 - **|< Previous button:** selects the previous route.
 - **[ ] Zoom to fit button:** zooms the map to fit all the POI visible at current filtering settings.
 - **>| Next button:** selects the next route.
-- **Pencil button:** opens currently selected Route in the **Route Editor**.
+- **Pencil button:** opens currently selected Route in the [[Route Editor|Route-Editor]].
 
 Touch the **Filter button** to enter the **Routes view filter** dialog:
 
@@ -38,7 +38,7 @@ The Browser menu launches other activities, and provides I/O to import and expor
 
 ![Main screen](http://dev.nwg.pl/redit/routes_browser_menu.png)
 
-- **Draw manually** runs empty **Route editor** to draw a route manually point-by-point.
+- **Draw manually** runs empty [[Route Editor|Route-Editor]] to draw a route manually point-by-point.
 - **Draw automatically** launches the **Route Creator** activity.
 - **Edit selected** opens the Route properties dialog for currently selected Route.
 - **Optimize selected** opens currently selected Route in the **Route Optimizer**.
