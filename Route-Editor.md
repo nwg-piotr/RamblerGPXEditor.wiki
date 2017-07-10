@@ -21,4 +21,4 @@ The markers number limitation applies to the POI too. If you turn the POI layer 
 - **End here** button deletes all route points after the selected one.
 - **Insert B4** button **inserts** a new route point **before** the selected one, halfway to the previous one.
 - **Delete** button deletes the currently selected route point.
-- **Apply** button applies the Route Point name you entered in the **Enter name** field.
+- **Apply** button saves the Route Point name you entered in the **Enter name** field.
