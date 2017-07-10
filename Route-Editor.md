@@ -4,9 +4,9 @@ The **Route Editor** activity performs a dual role:
 
 ![Route Editor](http://dev.nwg.pl/redit/route_editor.png)
 
-Pay attention that a limited, nearest to the center of the map number of route points is being drawn at a time, in order to limit the memory usage. Scroll / zoom the map in to select the area you want to edit.
+Pay attention that a limited to [`POINTS_DISPLAY_LIMIT`](https://github.com/nwg-piotr/RamblerGPXEditor/blob/master/Application/src/main/java/pl/nwg/dev/rambler/gpx/Data.java#L84), nearest to the center of the map number of route points is being drawn at a time, in order to limit the memory usage. Scroll / zoom the map in to select the area you want to edit.
 
-The markers number limitation applies to the POI too. If you turn the POI layer on, just the markers in the current map bounds will be drawn. As you scroll the map, the view should refresh on the [MotionEvent.ACTION_UP](https://github.com/nwg-piotr/RamblerGPXEditor/blob/master/Application/src/main/java/pl/nwg/dev/rambler/gpx/RouteEditorActivity.java#L959) event. Tap the map again if it happens not to.
+The markers number limitation applies to the POI too. If you turn the POI layer on, just the markers in the current map bounds will be drawn. As you scroll the map, the view should refresh on the [`MotionEvent.ACTION_UP`](https://github.com/nwg-piotr/RamblerGPXEditor/blob/master/Application/src/main/java/pl/nwg/dev/rambler/gpx/RouteEditorActivity.java#L959) event. Tap the map again if it happens not to.
 
 **Route point actions:**
 
