@@ -15,4 +15,5 @@ The markers number limitation applies to the POI too. If you turn the POI layer 
 
 ![Route Point Dialog](http://dev.nwg.pl/redit/route_editor_point_dialog.png)
 
-
+- **Enter name** if you want the Route Point to have one.
+- **Start/End button** breaks the Route in the selected point, and reorders points to establish Start and Finish here. **This only makes sense if the route is a loop**, and you want to **start from another place** than it was drawn originally.
