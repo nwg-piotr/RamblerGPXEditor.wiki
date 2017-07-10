@@ -2,7 +2,7 @@
 
 Routes Browser is the main screen you see after touching the **Route Manager** button. You can browse and select routes here, and also launch other route-related activities.
 
-As you first touch the **Zoom to fit** button, you may see a mess: many routes drawn one over another, or tiny, barely visible lines scattered around the map. In other words - graphical representation of your Routes database may be difficult to read at first sight:
+As you first touch the **Zoom to fit** button, you may see a mess: many routes drawn one over another, or tiny, barely visible lines scattered around the world. In other words - graphical representation of your Routes database may be difficult to read at first sight:
 
 ![Main screen](http://dev.nwg.pl/redit/routes_browser.png)
 
