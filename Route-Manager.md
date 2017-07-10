@@ -40,7 +40,7 @@ The Browser menu launches other activities, and provides I/O to import and expor
 
 - **Draw manually** runs empty **Route editor** to draw a route manually point-by-point.
 - **Draw automatically** launches the **Route Creator** activity.
-- **Edit selected** opens currently selected Route in the **Route Editor**.
+- **Edit selected** opens the Route properties dialog for currently selected Route.
 - **Optimize selected** opens currently selected Route in the **Route Optimizer**.
 - **Delete selected** deletes currently selected route.
 - **Clear all routes** deletes all routes from memory, regardless of the current view filtering.
