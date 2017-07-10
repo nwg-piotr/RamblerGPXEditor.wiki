@@ -8,3 +8,11 @@ Pay attention that a limited, nearest to the center of the map amount of route p
 
 The markers number limitation applies to the POI too. If you turn the POI layer on, just the markers in the current map bounds will be drawn. As you scroll the map, the view should refresh on the `MotionEvent.ACTION_UP` event. Tap the map again if it happens not to.
 
+**Route point actions:**
+
+- **Long press** the map to add a new route point.
+- **Touch a route point** to display the **Route Point Menu**:
+
+![Route Point Dialog](http://dev.nwg.pl/redit/route_editor_point_dialog.png)
+
+
