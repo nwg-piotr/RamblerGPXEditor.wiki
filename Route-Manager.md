@@ -29,3 +29,13 @@ Touch the **Filter button** to enter the **Routes view filter** dialog:
 The Browser menu launches other activities, and provides I/O to import and export routes. The features greyed out in the picture below apply to the currently selected route. 
 
 ![Main screen](http://dev.nwg.pl/redit/routes_browser_menu.png)
+
+- **Draw manually** runs empty **Route editor** to draw a route manually point-by-point.
+- **Draw automatically** launches the **Route Creator** activity.
+- **Edit selected** opens currently selected Route in the **Route Editor**.
+- **Optimize selected** opens currently selected Route in the **Route Optimizer**.
+- **Delete selected** deletes currently selected route.
+- **Clear all routes** deletes all routes from memory, regardless of the current view filtering.
+- **Import routes** imports to memory selected routes from an external GPX file.
+- **Import tracks** imports to memory selected tracks from an external GPX file, and converts them into routes.
+- **Export** allows to add selected routes from memory to an external GPX file.
