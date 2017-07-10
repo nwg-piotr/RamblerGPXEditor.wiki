@@ -39,3 +39,4 @@ The Browser menu launches other activities, and provides I/O to import and expor
 - **Import routes** imports to memory selected routes from an external GPX file.
 - **Import tracks** imports to memory selected tracks from an external GPX file, and converts them into routes.
 - **Export** allows to add selected routes from memory to an external GPX file.
+- **Show POI** checkbox determines if the POI layer should be drawn over the routes.
