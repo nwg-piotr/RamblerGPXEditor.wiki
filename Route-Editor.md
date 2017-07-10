@@ -22,3 +22,10 @@ The markers number limitation applies to the POI too. If you turn the POI layer 
 - **Insert B4** button **inserts** a new route point **before** the selected one, halfway to the previous one.
 - **Delete** button deletes the currently selected route point.
 - **Apply** button saves the Route Point name you entered in the **Enter name** field.
+
+If you turn the **Show POI** menu checkbox on, you can touch a POI marker to add its location as a Route Point:
+
+![Add from POI](http://dev.nwg.pl/redit/route_editor_poi2point.png)
+
+- Touch the **Append** button do add the POI position as the last Route Point.
+- Touch the **Insert** button to insert the POI location into the nearest Route segment.
