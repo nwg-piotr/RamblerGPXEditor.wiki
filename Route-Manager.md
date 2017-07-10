@@ -16,6 +16,14 @@ The application offers a couple of ways to navigate among your routes:
 
 Touch the map anywhere to deselect currently selected route. Touch the **Zoom to fit** button to scroll the map to the current selection boundaries (or to all routes if nothing selected).
 
+The bottom menu bar buttons:
+
+- **Filter button:** launches the view filtering dialog.
+- **|< previous button:** selects the previous route in current sorting order.
+- **[ ] Zoom to fit button:** zooms the map to fit all the POI visible at current filtering settings.
+- **>| next button:** selects the next route in current sorting order.
+- **Pencil button:** opens currently selected Route in the **Route Editor**
+
 Touch the **Filter button** to enter the **Routes view filter** dialog:
 
 ![Main screen](http://dev.nwg.pl/redit/routes_browser_filter.png)
