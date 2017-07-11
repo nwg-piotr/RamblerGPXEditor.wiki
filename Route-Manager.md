@@ -49,7 +49,8 @@ The Browser menu launches other activities, and provides I/O to import and expor
 - **Export** allows to add selected routes from memory to an external GPX file.
 - **Show POI** checkbox determines if the POI layer should be drawn over the routes.
 
-Although the **Track Manager** includes a handful of track-related tools, the **Import tracks** feature of the **Routes Browser** named above is worth of mention. If - for example - you've just recorded a workout with a GPX tracking application or device you can save it to a file, and import directly as a Route.
+Although the **Track Manager** includes a handful of track-related tools, the **Import tracks** feature of the **Routes Browser** named above is worth of mention. If - for example - you've just recorded a workout with a GPX tracking application or device, you can save it to a file, copy to your Android device and import directly as a Route.
 
 ![Importing Tracks](http://dev.nwg.pl/redit/routes_browser_import_tracks.png)
 
+You can either import raw Track and later open it in the **Route Optimizer**, or check the **Optimize** check box, enter **Max Route Points number** and a desired **Max Error** [m] value, to have the route optimized during conversion from the track format.
