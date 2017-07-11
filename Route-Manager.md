@@ -36,7 +36,7 @@ Touch the **Filter button** to enter the **Routes view filter** dialog:
 
 The Browser menu launches other activities, and provides I/O to import and export routes. The menu entries greyed out in the picture below apply to the currently selected route. 
 
-![Main screen](http://dev.nwg.pl/redit/routes_browser_menu.png)
+![Routes Browser Menu](http://dev.nwg.pl/redit/routes_browser_menu.png)
 
 - **Draw manually** runs empty [[Route Editor|Route-Editor]] to draw a route manually point-by-point.
 - **Draw automatically** launches the **Route Creator** activity.
@@ -48,3 +48,8 @@ The Browser menu launches other activities, and provides I/O to import and expor
 - **Import tracks** imports to memory selected tracks from an external GPX file, and converts them into routes.
 - **Export** allows to add selected routes from memory to an external GPX file.
 - **Show POI** checkbox determines if the POI layer should be drawn over the routes.
+
+Although the **Track Manager** includes a handful of track-related tools, the **Import tracks** feature of the **Routes Browser** named above is worth of mention. If - for example - you've just recorded a workout with a GPX tracking application or device you can save it to a file, and import directly as a Route.
+
+![Importing Tracks](http://dev.nwg.pl/redit/routes_browser_import_tracks.png)
+
