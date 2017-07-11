@@ -4,6 +4,8 @@ The **Route Creator** activity allows to define cardinal way points (such as Sta
 
 In the [[Routes Browser Menu|Route-Manager#routes-browser-menu]] select the **Draw automatically** entry to open the **Route Creator**. Long press the map to add way points. The straight line between them will be drawn.
 
+If you turn on the POI layer (use menu to do so), you can add your POI locations as the way points, in the same way as you did in the [[Route Editor|Route-Editor]].
+
 ![Entering Way Points](http://dev.nwg.pl/redit/route_creator_waypoints.png)
 
 Use the **Create Route Button** (below the **My Location Button**) to send routing request to the OSRM server. As soon as received, the resulting route will be drawn:
