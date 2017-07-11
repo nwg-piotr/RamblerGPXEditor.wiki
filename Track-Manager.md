@@ -12,3 +12,5 @@ The main screen offers an interface similar to the [[Routes Browser|Route-Manage
 1. Open the **Navigation Drawer** to comfortably select tracks from the list:
 
 ![Track Manager Drawer](http://dev.nwg.pl/redit/track_manager_drawer.png)
+
+As soon as you select a Track, the **Edit Button** (pencil) gets active. Touch it to edit the **Track properties**.
