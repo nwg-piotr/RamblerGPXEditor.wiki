@@ -13,4 +13,6 @@ The main screen offers an interface similar to the [[Routes Browser|Route-Manage
 
 ![Track Manager Drawer](http://dev.nwg.pl/redit/track_manager_drawer.png)
 
+Touch the map anywhere to deselect currently selected Track. Touch the **Zoom to fit** button to scroll the map to the current selection boundaries (or to all tracks if nothing selected).
+
 As soon as you select a Track, the **Edit Button** (pencil) gets active. Touch it to edit the **Track properties**.
