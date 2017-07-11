@@ -1,1 +1,13 @@
 The **Route Creator** activity allows to define cardinal way points (such as Start, Intermediate point(s) if necessary and Finish), and then ask a routing server for series of coordinates, to have a route drawn automatically. The @osmdroid library uses its `RoadManager` to obtain a polyline representing subsequent coordinates, and it works very well. However, this app implements its own [Open Source Routing Machine](http://project-osrm.org/) Demo Server requests, and makes use of the [GeoKarambola](https://sourceforge.net/projects/geokarambola) library: received coordinates, parsed into a `Route()`, are being optimized afterwards with the `GpxUtils.simplifyRoute(final int maxSegments, final double accuracyMtr)` method. This way the resulting Route consists of as many route points as necessary.
+
+In the [[Routes Browser Menu|Route-Manager#routes-browser-menu]] select the **Draw automatically** entry to open the **Route Creator**. Long press the map to add way points. The straight line between them will be drawn.
+
+![Entering Way Points](http://dev.nwg.pl/redit/route_creator_waypoints.png)
+
+Use the **Create Route Button** (below the **My Location Button**) to send routing request to the OSRM server. As soon as received, the resulting route will be drawn:
+
+![Received Route](http://dev.nwg.pl/redit/route_creator_route.png)
+
+You can still add or move way points. Press the **Create Route button** again to redraw the route. Use the **Save Button** in the bottom bar when ready. This will open the **Route Properties Dialog**:
+
+![Route Properties Dialog](http://dev.nwg.pl/redit/route_creator_properties.png)
