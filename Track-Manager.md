@@ -1,0 +1,4 @@
+The **Track Manager** is a single, and quite simple activity, which allows to **browse**, **delete**, **import** and **export tracks**. It also offers a tool to **convert** simple or multiple **Tracks into Routes**, and add / move them to your Routes database. There's no Tracks view filtering for two reasons:
+
+1. The GeoKarambola library doesn't offer a tracks view filter.
+1. Although the above could be done, storing a large number of tracks on an Android device and managing them may be a problem. Usually each Track contains large amount (thousands) of track points, which would cost your phone or tablet a lot of space to store and memory / processor usage to display. Surely it could be done in the future, if it turns out useful to anyone.
