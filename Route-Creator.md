@@ -13,3 +13,7 @@ You can still add, move or delete way points. Press the **Create Route button** 
 ![Route Properties Dialog](http://dev.nwg.pl/redit/route_creator_properties.png)
 
 The final way point way point location name will appear in the **Name** field. The **Type** field will be filled with the 'OSRM' value. The **Description** field will stay empty. Edit each value if necessary. Press the **Apply** button to add the newly created Route to the database. Use the **Edit points** button to add the route to the database, and open it in the [[Route Editor|Route-Editor]].
+
+In the **Route Creator Menu**, apart from the **Show POI** checkbox, you'll also find the entry to clear all the way points you entered.
+
+![Route Creator Menu](http://dev.nwg.pl/redit/route_creator_menu.png)
