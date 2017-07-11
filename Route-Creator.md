@@ -1,0 +1,1 @@
+The **Route Creator** activity allows to define cardinal way points such as Start, Intermediate point(s) if necessary and Finish, and then ask a routing server for series of coordinates, to have a route drawn automatically. 
