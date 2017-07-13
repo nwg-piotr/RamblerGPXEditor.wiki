@@ -1,6 +1,6 @@
 The **Route Creator** activity allows to define cardinal way points (such as Start, Intermediate point(s) if necessary and Finish), and then ask a routing server for series of coordinates, to have a route drawn automatically. The @osmdroid library uses its `RoadManager` to obtain a polyline representing subsequent coordinates, and it works very well. However, this app implements its own [Open Source Routing Machine](http://project-osrm.org/) Demo Server requests, and makes use of the [GeoKarambola](https://sourceforge.net/projects/geokarambola) library: received coordinates, parsed into a `Route()`, are being optimized afterwards with the `GpxUtils.simplifyRoute(final int maxSegments, final double accuracyMtr)` method. This way the resulting Route consists of as many route points as necessary.
 
-**NOTE:** the **Routing Type Button** (car / bicycle / pedestrian) works with the MapQuest routing only. [[Read more about routing servers|Route-Creator#routing-server]].
+**Please note, that the Route Creator is a bonus feature, and there are no guarantees regarding availability, stability or correctness of results.** **Also:** the **Routing Type Button** (car / bicycle / pedestrian) works with the MapQuest routing only. [[Read more about routing servers|Route-Creator#routing-server]].
 
 In the [[Routes Browser Menu|Route-Manager#routes-browser-menu]] select the **Draw automatically** entry to open the **Route Creator**. Long press the map to add way points. The straight line between them will be drawn.
 
@@ -24,4 +24,14 @@ In the **Route Creator Menu**, apart from the **Show POI** checkbox, you'll also
 
 ## Routing Server
 
+Open the **Route Creator Menu**, select the **Routing server** entry to change the routing provider.
+
 ![Choosing a routing server](http://dev.nwg.pl/redit/route_creator_server.png)
+
+### OSRM
+
+Uses the [Open Source Routing Machine](http://project-osrm.org) Demo server. Does not support routing types. Read more about [limitations](https://github.com/Project-OSRM/osrm-backend/wiki/Demo-server) and the [API Usage Policy](https://github.com/Project-OSRM/osrm-backend/wiki/Api-usage-policy).
+
+### MapQuest
+
+Uses the [MapQuest Directions API](https://developer.mapquest.com/documentation/directions-api) and the Free plan with 15,000 transactions per month limitation. It means, that the **routing may stop working when the monthly requests limit exceeded**.
