@@ -8,7 +8,7 @@ If you turn on the POI layer (use menu to do so), you can add your POI locations
 
 ![Entering Way Points](http://dev.nwg.pl/redit/route_creator_waypoints.png)
 
-Use the **Create Route Button** (below the **My Location Button**) to send routing request to the OSRM server. As soon as received, the resulting route will be drawn:
+Use the **Create Route Button** (below the **My Location Button**) to send routing request to the [[routing server|Route-Creator#routing-server]]. As soon as received, the resulting route will be drawn:
 
 ![Received Route](http://dev.nwg.pl/redit/route_creator_route.png)
 
