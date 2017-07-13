@@ -24,7 +24,7 @@ In the **Route Creator Menu**, apart from the **Show POI** checkbox, you'll also
 
 ## Routing Server
 
-Open the **Route Creator Menu**, select the **Routing server** entry to change the routing provider.
+Open the **Route Creator Menu**, select the **Routing server** entry to select the routing provider. OSRM is selected by default.
 
 ![Choosing a routing server](http://dev.nwg.pl/redit/route_creator_server.png)
 
