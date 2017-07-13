@@ -1,6 +1,6 @@
 The **Route Creator** activity allows to define cardinal way points (such as Start, Intermediate point(s) if necessary and Finish), and then ask a routing server for series of coordinates, to have a route drawn automatically. The @osmdroid library uses its `RoadManager` to obtain a polyline representing subsequent coordinates, and it works very well. However, this app implements its own [Open Source Routing Machine](http://project-osrm.org/) Demo Server requests, and makes use of the [GeoKarambola](https://sourceforge.net/projects/geokarambola) library: received coordinates, parsed into a `Route()`, are being optimized afterwards with the `GpxUtils.simplifyRoute(final int maxSegments, final double accuracyMtr)` method. This way the resulting Route consists of as many route points as necessary.
 
-**NOTE:** the **Routing Type Button** (car / bicycle / walking icon) works with the MapQuest routing only. [[Read more about routing servers|Route-Creator/#routing-server]]
+**NOTE:** the **Routing Type Button** (car / bicycle / walking icon) works with the MapQuest routing only. [[Read more about routing servers|Route-Creator#routing-server]].
 
 In the [[Routes Browser Menu|Route-Manager#routes-browser-menu]] select the **Draw automatically** entry to open the **Route Creator**. Long press the map to add way points. The straight line between them will be drawn.
 
