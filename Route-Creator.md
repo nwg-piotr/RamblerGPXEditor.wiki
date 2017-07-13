@@ -34,4 +34,4 @@ Uses the [Open Source Routing Machine](http://project-osrm.org) Demo server. Doe
 
 ### MapQuest
 
-Uses the [MapQuest Directions API](https://developer.mapquest.com/documentation/directions-api) and the Free plan with 15,000 transactions per month limitation. It means, that the **routing may stop working when the monthly requests limit exceeded**. By using this feature, you agree on MapQuest [Terms of use](http://hello.mapquest.com/terms-of-use).
+Uses the [MapQuest Directions API](https://developer.mapquest.com/documentation/directions-api) and the Free plan with 15,000 transactions per month limitation. It means, that the **routing may stop working when the monthly requests limit exceeded**. By using this feature, you agree on the MapQuest [Terms of use](http://hello.mapquest.com/terms-of-use).
