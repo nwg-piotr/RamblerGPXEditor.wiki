@@ -21,3 +21,7 @@ The final way point way point location name will appear in the **Name** field. T
 In the **Route Creator Menu**, apart from the **Show POI** checkbox, you'll also find the entry to clear all the way points you entered.
 
 ![Route Creator Menu](http://dev.nwg.pl/redit/route_creator_menu2.png)
+
+## Routing Server
+
+![Choosing a routing server](http://dev.nwg.pl/redit/route_creator_server.png)
